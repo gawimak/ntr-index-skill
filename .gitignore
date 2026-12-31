@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+private/
+reports/
+.env*
+*.txt
+*.csv
+*.json
+*.svg
+*.png
+*.jpg
+*.zip
+!examples/demo.txt
+!examples/result.txt
+!examples/demo.svg
